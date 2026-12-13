@@ -1,0 +1,27 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Instalar CHICKEN Scheme
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y chicken-bin
+      - name: Testes
+        run: |
+          chmod +x bin/ara354
+          make test
+      - name: Versão e demo
+        run: |
+          ./bin/ara354 --version
+          ./bin/ara354 demo
+      - name: grafico.svg determinístico
+        run: |
+          make grafico
+          git diff --exit-code assets/grafico.svg
