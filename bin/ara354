@@ -1,0 +1,74 @@
+#!/bin/sh
+# Lançador do ARA 354 — Álgebra Homológica em Scheme (CHICKEN).
+# Acha csc/csi via $CHICKEN_HOME, ~/chicken ou PATH; compila o
+# programa uma vez (cache fora do repositório) e executa o binário.
+# Zero eggs: só o núcleo do CHICKEN + FFI na libc.
+DIR=$(CDPATH= cd -- "$(dirname -- "$0")/.." && pwd)
+export ARA354_HOME="$DIR"
+# csc chama o compilador C pelo PATH; garante um mínimo (env -i).
+PATH="${PATH:-/usr/local/bin:/usr/bin:/bin}"
+export PATH
+
+CSC=""
+CSI=""
+for base in "${CHICKEN_HOME:-}" "${HOME:-/nonexistent}/chicken" \
+            /home/hatch/chicken /usr/local /usr; do
+  if [ -n "$base" ] && [ -x "$base/bin/csc" ]; then
+    CSC="$base/bin/csc"
+    CSI="$base/bin/csi"
+    break
+  fi
+done
+if [ -z "$CSC" ] && command -v csc >/dev/null 2>&1; then
+  CSC=$(command -v csc)
+  CSI=$(command -v csi || true)
+fi
+if [ -z "$CSC" ]; then
+  echo "Erro: CHICKEN Scheme (csc) não encontrado." >&2
+  echo "Instale o CHICKEN 5 (https://call-cc.org) ou defina CHICKEN_HOME." >&2
+  exit 1
+fi
+
+# Uso interno (testes/ferramentas): ./bin/ara354 --csi -s arquivo.scm
+if [ "${1:-}" = "--csi" ]; then
+  shift
+  if [ -z "$CSI" ] || [ ! -x "$CSI" ]; then
+    echo "Erro: csi não encontrado ao lado do csc." >&2
+    exit 1
+  fi
+  exec "$CSI" "$@"
+fi
+
+if [ -n "${ARA354_CACHE:-}" ]; then
+  CACHE="$ARA354_CACHE"
+elif [ -n "${HOME:-}" ]; then
+  CACHE="${XDG_CACHE_HOME:-$HOME/.cache}/ara354"
+else
+  CACHE="/tmp/ara354-cache"
+fi
+BIN="$CACHE/ara354-bin"
+
+precisa_compilar=0
+if [ ! -x "$BIN" ]; then
+  precisa_compilar=1
+else
+  for fonte in "$DIR"/src/*.scm; do
+    if [ "$fonte" -nt "$BIN" ]; then
+      precisa_compilar=1
+      break
+    fi
+  done
+fi
+
+if [ "$precisa_compilar" = "1" ]; then
+  mkdir -p "$CACHE" || exit 1
+  TMP="$CACHE/ara354-bin.tmp.$$"
+  (cd "$DIR" && "$CSC" -O2 -o "$TMP" src/main.scm) || {
+    rm -f "$TMP"
+    echo "Erro: falha ao compilar com $CSC." >&2
+    exit 1
+  }
+  mv "$TMP" "$BIN" || exit 1
+fi
+
+exec "$BIN" "$@"
