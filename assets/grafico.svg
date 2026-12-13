@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="420" viewBox="0 0 760 420">
+  <rect width="760" height="420" fill="#0d1117"/>
+  <text x="380" y="36" fill="#e6edf3" font-family="monospace" font-size="20" font-weight="bold" text-anchor="middle">A exatidão, medida pela homologia</text>
+  <text x="380" y="60" fill="#8b949e" font-family="monospace" font-size="14" text-anchor="middle">complexos de cadeias: d∘d = 0, H = ker d / im d</text>
+  <rect x="35" y="84" width="210" height="252" rx="10" fill="#161b22" stroke="#3fb950" stroke-width="2"/>
+  <text x="140" y="112" fill="#e6edf3" font-family="monospace" font-size="16" font-weight="bold" text-anchor="middle">esfera S²</text>
+  <rect x="35" y="128" width="56" height="52" rx="10" fill="#161b22" stroke="#3fb950" stroke-width="2"/>
+  <text x="63" y="152" fill="#e6edf3" font-family="monospace" font-size="15" font-weight="bold" text-anchor="middle">C2</text>
+  <text x="63" y="170" fill="#8b949e" font-family="monospace" font-size="12" text-anchor="middle">dim 4</text>
+  <rect x="112" y="128" width="56" height="52" rx="10" fill="#161b22" stroke="#3fb950" stroke-width="2"/>
+  <text x="140" y="152" fill="#e6edf3" font-family="monospace" font-size="15" font-weight="bold" text-anchor="middle">C1</text>
+  <text x="140" y="170" fill="#8b949e" font-family="monospace" font-size="12" text-anchor="middle">dim 6</text>
+  <rect x="189" y="128" width="56" height="52" rx="10" fill="#161b22" stroke="#3fb950" stroke-width="2"/>
+  <text x="217" y="152" fill="#e6edf3" font-family="monospace" font-size="15" font-weight="bold" text-anchor="middle">C0</text>
+  <text x="217" y="170" fill="#8b949e" font-family="monospace" font-size="12" text-anchor="middle">dim 4</text>
+  <line x1="91" y1="154" x2="112" y2="154" stroke="#8b949e" stroke-width="2"/>
+  <polygon points="112,154 104,150 104,158" fill="#8b949e"/>
+  <text x="101" y="146" fill="#8b949e" font-family="monospace" font-size="12" text-anchor="middle">d2</text>
+  <line x1="168" y1="154" x2="189" y2="154" stroke="#8b949e" stroke-width="2"/>
+  <polygon points="189,154 181,150 181,158" fill="#8b949e"/>
+  <text x="178" y="146" fill="#8b949e" font-family="monospace" font-size="12" text-anchor="middle">d1</text>
+  <text x="140" y="222" fill="#3fb950" font-family="monospace" font-size="15" font-weight="bold" text-anchor="middle">H(Q) = (1, 0, 1)</text>
+  <text x="140" y="248" fill="#8b949e" font-family="monospace" font-size="13" text-anchor="middle">χ = 2 · P(t) = 1 + t^2</text>
+  <text x="140" y="276" fill="#d29922" font-family="monospace" font-size="13" text-anchor="middle">tetraedro: 4F, 6A, 4V</text>
+  <text x="140" y="300" fill="#d29922" font-family="monospace" font-size="13" text-anchor="middle">d² = 0 conferido</text>
+  <rect x="275" y="84" width="210" height="252" rx="10" fill="#161b22" stroke="#58a6ff" stroke-width="2"/>
+  <text x="380" y="112" fill="#e6edf3" font-family="monospace" font-size="16" font-weight="bold" text-anchor="middle">toro T²</text>
+  <rect x="275" y="128" width="56" height="52" rx="10" fill="#161b22" stroke="#58a6ff" stroke-width="2"/>
+  <text x="303" y="152" fill="#e6edf3" font-family="monospace" font-size="15" font-weight="bold" text-anchor="middle">C2</text>
+  <text x="303" y="170" fill="#8b949e" font-family="monospace" font-size="12" text-anchor="middle">dim 1</text>
+  <rect x="352" y="128" width="56" height="52" rx="10" fill="#161b22" stroke="#58a6ff" stroke-width="2"/>
+  <text x="380" y="152" fill="#e6edf3" font-family="monospace" font-size="15" font-weight="bold" text-anchor="middle">C1</text>
+  <text x="380" y="170" fill="#8b949e" font-family="monospace" font-size="12" text-anchor="middle">dim 2</text>
+  <rect x="429" y="128" width="56" height="52" rx="10" fill="#161b22" stroke="#58a6ff" stroke-width="2"/>
+  <text x="457" y="152" fill="#e6edf3" font-family="monospace" font-size="15" font-weight="bold" text-anchor="middle">C0</text>
+  <text x="457" y="170" fill="#8b949e" font-family="monospace" font-size="12" text-anchor="middle">dim 1</text>
+  <line x1="331" y1="154" x2="352" y2="154" stroke="#8b949e" stroke-width="2"/>
+  <polygon points="352,154 344,150 344,158" fill="#8b949e"/>
+  <text x="341" y="146" fill="#8b949e" font-family="monospace" font-size="12" text-anchor="middle">d2</text>
+  <line x1="408" y1="154" x2="429" y2="154" stroke="#8b949e" stroke-width="2"/>
+  <polygon points="429,154 421,150 421,158" fill="#8b949e"/>
+  <text x="418" y="146" fill="#8b949e" font-family="monospace" font-size="12" text-anchor="middle">d1</text>
+  <text x="380" y="222" fill="#3fb950" font-family="monospace" font-size="15" font-weight="bold" text-anchor="middle">H(Q) = (1, 2, 1)</text>
+  <text x="380" y="248" fill="#8b949e" font-family="monospace" font-size="13" text-anchor="middle">χ = 0 · P(t) = 1 + 2t + t^2</text>
+  <text x="380" y="276" fill="#d29922" font-family="monospace" font-size="13" text-anchor="middle">CW mínima, d = 0</text>
+  <text x="380" y="300" fill="#d29922" font-family="monospace" font-size="13" text-anchor="middle">H1 = Z²: dois ciclos</text>
+  <rect x="515" y="84" width="210" height="252" rx="10" fill="#161b22" stroke="#d29922" stroke-width="2"/>
+  <text x="620" y="112" fill="#e6edf3" font-family="monospace" font-size="16" font-weight="bold" text-anchor="middle">RP²</text>
+  <rect x="515" y="128" width="56" height="52" rx="10" fill="#161b22" stroke="#d29922" stroke-width="2"/>
+  <text x="543" y="152" fill="#e6edf3" font-family="monospace" font-size="15" font-weight="bold" text-anchor="middle">C2</text>
+  <text x="543" y="170" fill="#8b949e" font-family="monospace" font-size="12" text-anchor="middle">dim 1</text>
+  <rect x="592" y="128" width="56" height="52" rx="10" fill="#161b22" stroke="#d29922" stroke-width="2"/>
+  <text x="620" y="152" fill="#e6edf3" font-family="monospace" font-size="15" font-weight="bold" text-anchor="middle">C1</text>
+  <text x="620" y="170" fill="#8b949e" font-family="monospace" font-size="12" text-anchor="middle">dim 1</text>
+  <rect x="669" y="128" width="56" height="52" rx="10" fill="#161b22" stroke="#d29922" stroke-width="2"/>
+  <text x="697" y="152" fill="#e6edf3" font-family="monospace" font-size="15" font-weight="bold" text-anchor="middle">C0</text>
+  <text x="697" y="170" fill="#8b949e" font-family="monospace" font-size="12" text-anchor="middle">dim 1</text>
+  <line x1="571" y1="154" x2="592" y2="154" stroke="#8b949e" stroke-width="2"/>
+  <polygon points="592,154 584,150 584,158" fill="#8b949e"/>
+  <text x="581" y="146" fill="#8b949e" font-family="monospace" font-size="12" text-anchor="middle">d2</text>
+  <line x1="648" y1="154" x2="669" y2="154" stroke="#8b949e" stroke-width="2"/>
+  <polygon points="669,154 661,150 661,158" fill="#8b949e"/>
+  <text x="658" y="146" fill="#8b949e" font-family="monospace" font-size="12" text-anchor="middle">d1</text>
+  <text x="620" y="222" fill="#3fb950" font-family="monospace" font-size="15" font-weight="bold" text-anchor="middle">H(Q) = (1, 0, 0)</text>
+  <text x="620" y="248" fill="#8b949e" font-family="monospace" font-size="13" text-anchor="middle">χ = 1 · P(t) = 1</text>
+  <text x="620" y="276" fill="#d29922" font-family="monospace" font-size="13" text-anchor="middle">H(GF(2)) = (1, 1, 1)</text>
+  <text x="620" y="300" fill="#d29922" font-family="monospace" font-size="13" text-anchor="middle">torção: H1 = Z/2</text>
+  <text x="380" y="372" fill="#8b949e" font-family="monospace" font-size="13" text-anchor="middle">χ = Σ (-1)^k dim C_k = Σ (-1)^k b_k</text>
+  <text x="380" y="402" fill="#8b949e" font-family="monospace" font-size="13" text-anchor="middle">ARA 354 — Álgebra Homológica em Scheme</text>
+</svg>
