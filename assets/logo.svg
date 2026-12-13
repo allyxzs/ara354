@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="360" viewBox="0 0 360 360">
+  <rect width="360" height="360" rx="48" fill="#0d1117"/>
+  <rect x="10" y="10" width="340" height="340" rx="42" fill="none" stroke="#58a6ff" stroke-width="3"/>
+  <rect x="36" y="128" width="72" height="72" rx="14" fill="#161b22" stroke="#3fb950" stroke-width="3"/>
+  <rect x="144" y="128" width="72" height="72" rx="14" fill="#161b22" stroke="#58a6ff" stroke-width="3"/>
+  <rect x="252" y="128" width="72" height="72" rx="14" fill="#161b22" stroke="#d29922" stroke-width="3"/>
+  <text x="72" y="174" fill="#e6edf3" font-family="monospace" font-size="30" font-weight="bold" text-anchor="middle">C2</text>
+  <text x="180" y="174" fill="#e6edf3" font-family="monospace" font-size="30" font-weight="bold" text-anchor="middle">C1</text>
+  <text x="288" y="174" fill="#e6edf3" font-family="monospace" font-size="30" font-weight="bold" text-anchor="middle">C0</text>
+  <line x1="112" y1="164" x2="140" y2="164" stroke="#8b949e" stroke-width="3"/>
+  <polygon points="140,164 130,158 130,170" fill="#8b949e"/>
+  <line x1="220" y1="164" x2="248" y2="164" stroke="#8b949e" stroke-width="3"/>
+  <polygon points="248,164 238,158 238,170" fill="#8b949e"/>
+  <text x="126" y="148" fill="#8b949e" font-family="monospace" font-size="17" text-anchor="middle">d2</text>
+  <text x="234" y="148" fill="#8b949e" font-family="monospace" font-size="17" text-anchor="middle">d1</text>
+  <text x="180" y="92" fill="#e6edf3" font-family="monospace" font-size="24" font-weight="bold" text-anchor="middle">d∘d = 0</text>
+  <text x="180" y="252" fill="#3fb950" font-family="monospace" font-size="21" text-anchor="middle">H = ker d / im d</text>
+  <text x="180" y="322" fill="#e6edf3" font-family="monospace" font-size="34" font-weight="bold" text-anchor="middle">ARA 354</text>
+</svg>
